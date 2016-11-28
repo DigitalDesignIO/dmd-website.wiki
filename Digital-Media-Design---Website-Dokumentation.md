@@ -1,4 +1,4 @@
-## Installation
+## [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/Installation)
 
 ## Dependencies
 
