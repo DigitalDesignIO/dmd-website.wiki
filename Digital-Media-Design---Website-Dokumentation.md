@@ -1,4 +1,4 @@
-# Digital Media Design - HS Weingarten
+## Installation
 
 ## Dependencies
 
