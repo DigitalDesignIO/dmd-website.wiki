@@ -1,6 +1,6 @@
 ## [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/2.-Installation)
 
-## The Panel
+## The Panelhttps://github.com/DigitalDesignIO/dmd-website/wiki/_new
 
 You can find the login for Kirby's admin interface at your `"http://localhost/someName/app/panel"`
 
