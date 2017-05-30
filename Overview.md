@@ -1,4 +1,4 @@
-## [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/2.-Installation)
+## [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/Installation)
 
 ## The Panel
 
