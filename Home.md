@@ -1,7 +1,7 @@
 # DmD Website Wiki
 
-## [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/Installation)
-## [Project Structure](https://github.com/DigitalDesignIO/dmd-website/wiki/Project-structure)
+#### [Installation](https://github.com/DigitalDesignIO/dmd-website/wiki/Installation)
+#### [Project Structure](https://github.com/DigitalDesignIO/dmd-website/wiki/Project-structure)
 
 ## The Panel
 
