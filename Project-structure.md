@@ -32,3 +32,6 @@ You have changed some styling of the website via css. Now you want to publish th
 
 * The same has to be done if you change the javascript files. Then you would have to upload the `footer.php` file located under `dist/site/snippets/footer.php`. along with your newly hashed javascript files from the asset folder.
 
+## wiki/
+
+That folder contains this wiki and is handled as a separate git repository. You can edit locally and push changes to github or edit it directly on github under the wiki tab.
